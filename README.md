@@ -45,8 +45,8 @@ Sau khi khởi chạy dự án, bạn có thể truy cập ngay vào các đư�
 
 1. Clone dự án:
 ```bash
-git clone <your-repo-url>
-cd seven-eleven-product-order
+git clone https://github.com/phucDev-2004/ministore-product-order.git
+cd ministore-product-order
 ```
 
 2. Build và chạy bằng Maven:
